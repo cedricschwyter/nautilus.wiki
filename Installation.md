@@ -14,17 +14,13 @@ The project comes with an install script for Linux systems. It offers support fo
 
 ## Windows
 
-Generate the Visual Studio build files with CMake. Download and install the CMake GUI from [their official website](cmake.org/download). Clone the repository and initialize all submodules by either cloning the repository recursively
+Generate the Visual Studio build files with CMake. Download and install the CMake GUI from [their official website](cmake.org/download). Clone the repository and initialize all submodules by cloning the repository recursively:
 
     git clone --recursive https://github.com/D3PSI/nautilus.git
 
-or manually initializing the necessary submodules:
-
-    git submodule update --init --recursive
-
 Then generate the Visual Studio build files, either via the command line:
 
-    cmake -G "Visual Studio 16 2019" nautilus/
+    cmake -G "Visual Studio 16 2019" -S nautilus/ -B nautilus/build
 
 or the GUI by specifying the project root directory as the source directory and the `bin/` folder in the project root directory as the output directory. Click configure and then generate. If there are any errors, make sure you have all the [dependencies](#dependencies) installed correctly.
 
