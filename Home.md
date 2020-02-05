@@ -1,6 +1,7 @@
-Welcome to the nautilus wiki!
+# nautilus
 
 ![Nautilus Icon](https://github.com/D3PSI/nautilus/blob/master/res/images/icons/nautilus.png)
+
 
 [![Build Status](https://travis-ci.com/D3PSI/nautilus.svg?branch=master)](https://travis-ci.com/D3PSI/nautilus)
 [![C/C++ CI](https://github.com/D3PSI/nautilus/workflows/C/C++%20CI/badge.svg)](https://github.com/D3PSI/nautilus/actions?query=workflow%3A"C%2FC%2B%2B+CI")
@@ -15,4 +16,6 @@ Welcome to the nautilus wiki!
 [![GPLv3 license](https://img.shields.io/badge/License-GPLv3-blue.svg)](http://perso.crans.org/besson/LICENSE.html)
 [![Awesome Badges](https://img.shields.io/badge/badges-awesome-green.svg)](https://github.com/D3PSI/nautilus)
 
-Get started with the installation!
+This repository includes a complete render engine with multiple graphics APIs, including the Khronos APIs OpenGL and Vulkan.
+
+Get right started with the installation process!
