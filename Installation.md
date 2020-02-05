@@ -22,7 +22,7 @@ Then generate the Visual Studio build files, either via the command line:
 
     cmake -G "Visual Studio 16 2019" -S nautilus/ -B nautilus/build
 
-or the GUI by specifying the project root directory as the source directory and the `bin/` folder in the project root directory as the output directory. Click configure and then generate. If there are any errors, make sure you have all the [dependencies](#dependencies) installed correctly.
+or the GUI by specifying the project root directory as the source directory and the `build/` folder in the project root directory as the output directory. Click configure and then generate. If there are any errors, make sure you have all the [dependencies](#dependencies) installed correctly.
 
 Open the generated Visual Studio solution file in Microsoft Visual Studio, change the configuration to Release and the architexture to x64. You should now be able to build and run the examples.
 
