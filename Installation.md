@@ -10,7 +10,7 @@ The project further depends on libraries like GLFW, SDL2, SDL2_image, GLM and IM
 
 The project comes with an install script for Linux systems. It offers support for Debian, Fedora and Arch/Manjaro. Download and run the installer:
 
-    wget d3psi.net/nautilus-install.sh && sudo bash nautilus-install.sh
+    wget raw.githubusercontent.com/D3PSI/nautilus/master/nautilus-install.sh && sudo bash nautilus-install.sh
 
 ## Windows
 
