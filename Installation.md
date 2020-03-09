@@ -10,8 +10,9 @@ The project further depends on libraries like GLFW, SDL2, SDL2_image, GLM and IM
 
 The project comes with an install script for Linux systems. It offers support for Debian, Fedora and Arch/Manjaro. Download and run the installer:
 
-    wget raw.githubusercontent.com/D3PSI/nautilus/master/nautilus-install.sh && sudo bash nautilus-install.sh
-
+    git clone https://github.com/D3PSI/nautilus.git
+    cd nautilus/
+    sudo bash nautilus-install.sh
 ## Windows
 
 Generate the Visual Studio build files with CMake. Download and install the CMake GUI from [their official website](cmake.org/download). Clone the repository and initialize all submodules by cloning the repository recursively:
