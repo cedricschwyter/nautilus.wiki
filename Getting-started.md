@@ -10,18 +10,16 @@ To create a basic window with your favorite graphics API (OpenGL in the example)
 
         /**
         * Gets executed when the shell is attached to the core
-        * @return Returns a NautilusStatus status code
         */
-        NautilusStatus onAttach(void) {
-            return NAUTILUS_STATUS_OK;
+        void onAttach(void) {
+            // statements to execute on attachment here
         }
 
         /**
         * Gets executed at the specified frequency to compute rendering operations
-        * @return Returns a NautilusStatus status code
         */
-        NautilusStatus onRender(void) {
-            return NAUTILUS_STATUS_OK;
+        void onRender(void) {
+            // rendering statements here
         }
 
     };
