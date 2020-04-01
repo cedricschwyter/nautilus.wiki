@@ -2,9 +2,9 @@
 
 ## Dependencies
 
-You must have the Vulkan SDK installed and added to your PATH environment variable on Windows systems for the installation process to work. CMake will not find Vulkan otherwise.
+You must have the Vulkan SDK installed and added to your PATH environment variable on Windows and macOS systems for the installation process to work. CMake will not find Vulkan otherwise.
 
-The project further depends on libraries like GLFW, SDL2, SDL2_image, GLM and IMGUI.
+The project further depends on libraries like ASSIMP, GLFW, GLM, irrklang and IMGUI, which are installed through your systems package manager if possible or compiled with the project itself. They are mostly included in the repository as a submodule, making dependency management really easy. The project is thus fully cross-platform (at least amongst the platforms that support the API's)
 
 ## Linux
 
@@ -13,6 +13,7 @@ The project comes with an install script for Linux systems. It offers support fo
     git clone https://github.com/D3PSI/nautilus.git
     cd nautilus/
     sudo bash nautilus-install.sh
+
 ## Windows
 
 Generate the Visual Studio build files with CMake. Download and install the CMake GUI from [their official website](cmake.org/download). Clone the repository and initialize all submodules by cloning the repository recursively:
@@ -29,4 +30,8 @@ Open the generated Visual Studio solution file in Microsoft Visual Studio, chang
 
 ## macOS
 
-Currently and in the near future, there will be no official support for macOS.
+For macOS you can also run the integrated installer from the repository after cloning, just like the [Linux installation instructions](#linux) say:
+
+    git clone https://github.com/D3PSI/nautilus.git
+    cd nautilus/
+    bash nautilus-install.sh
