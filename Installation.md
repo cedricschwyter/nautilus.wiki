@@ -35,3 +35,5 @@ For macOS you can also run the integrated installer from the repository after cl
     git clone https://github.com/D3PSI/nautilus.git
     cd nautilus/
     bash nautilus-install.sh
+
+**SUPPORT ON MACOS IS EXPERIMENTAL!** You may very well run into issues with linking libraries such as GLFW or the Vulkan MoltenVK libaries. Just a heads up that there is **no official support for macOS**. You are responsible to make it work on your own. The precompiled binaries for example (the ones you can download from the GitHub Releases) do not include GLFW dynamic libraries and ASSIMP and Vulkan/MoltenVK libraries. You must thus install these on your own if you intend to run the precompiled examples.
